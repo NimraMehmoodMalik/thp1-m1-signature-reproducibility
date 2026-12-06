@@ -1,0 +1,3 @@
+"variant","core_testable","conserved","conserved_pct","conserved_or_weaker_pct","eq_normal","eq_normal_BH","exceeds_normal","exceeds_normal_BH","eq_t","eq_t_BH","exceeds_t","exceeds_t_BH","median_df"
+"Main: 5 primary, 6 THP-1",1347,643,47.7,57.5,211,24,152,21,156,0,113,0,7.3
+"Four time-matched THP-1 datasets",1271,669,52.6,64.7,161,22,166,57,92,0,123,0,5

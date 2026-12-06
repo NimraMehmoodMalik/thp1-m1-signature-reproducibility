@@ -1,0 +1,6 @@
+"held_out","core_in_others","core_testable_in_held_out","spearman_all","sign_concordance_core","pct_core_sig_same_sign"
+"GSE61298",1426,1381,0.756,0.954,88.5
+"GSE57614",1653,1609,0.625,0.917,63.8
+"GSE162698",1580,1256,0.813,0.98,84
+"GSE157182",1586,1394,0.753,0.98,82.4
+"GSE154345",1666,1440,0.729,0.96,86

@@ -1,0 +1,3 @@
+"variant","core_testable","conserved","conserved_pct","weaker","not_reproduced","opposite","conserved_or_weaker_pct","equivalent","equivalent_pct","equivalent_after_BH","exceeds_margin","exceeds_after_BH","TNF_class"
+"Without GSE201354",1324,625,47.2,170,517,12,60,188,14.2,21,134,14,"not_reproduced_in_THP1"
+"Without the three two-sample datasets",1546,595,38.5,273,647,31,56.1,149,9.6,14,131,26,"not_reproduced_in_THP1"

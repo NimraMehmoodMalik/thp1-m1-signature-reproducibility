@@ -1,0 +1,13 @@
+variant,core,testable,conserved,weaker,notrep,opposite,pct_cons,pct_cons_weak,eq_t,eq_pct_t,inconc_t,exceeds_t,eq_bh_t,exceeds_bh_t,eq_normal,eq_pct_normal,inconc_normal,exceeds_normal,eq_bh_normal,exceeds_bh_normal,thp_specific,TNF
+"Main: 5 primary, 6 THP-1",1347,1347,643,132,562,10,47.7,57.5,156,11.6,1078,113,0,0,211,15.7,984,152,24,21,297,not_reproduced_in_THP1
+Without E-MTAB-5917,1317,1317,696,116,465,40,52.8,61.7,134,10.2,1046,137,0,0,192,14.6,950,175,22,57,551,not_reproduced_in_THP1
+GSE159112 + GSE234829 only,1061,1061,445,235,335,46,41.9,64.1,88,8.3,907,66,0,0,149,14.0,795,117,71,40,242,not_reproduced_in_THP1
+Three added THP-1 only,1311,1311,788,99,364,60,60.1,67.7,72,5.5,1115,124,0,4,150,11.4,962,199,24,95,841,conserved
+Without GSE201354,1324,1324,625,170,517,12,47.2,60.0,124,9.4,1104,96,0,0,188,14.2,1002,134,21,14,300,not_reproduced_in_THP1
+Without the three datasets with two samples per arm (core from four primary datasets),1546,1546,595,273,647,31,38.5,56.1,86,5.6,1384,76,0,0,149,9.6,1266,131,14,26,367,not_reproduced_in_THP1
+Only the four time-matched THP-1 datasets (without E-MTAB-5917 and GSE201354),1271,1271,669,153,400,49,52.6,64.7,92,7.2,1056,123,0,0,161,12.7,944,166,22,57,565,not_reproduced_in_THP1
+Pseudo-count 1,1262,1262,599,140,515,8,47.5,58.6,150,11.9,1020,92,0,0,210,16.6,924,128,26,13,288,not_reproduced_in_THP1
+Fixed-effect THP-1,1347,1347,560,215,562,10,41.6,57.5,296,22.0,866,185,35,4,391,29.0,720,236,245,141,229,not_reproduced_in_THP1
+4 primary (without GSE154345),1598,1598,684,169,721,24,42.8,53.4,133,8.3,1331,134,0,0,195,12.2,1221,182,13,46,485,not_reproduced_in_THP1
+Core from four primary datasets (without GSE57614),1677,1677,773,156,736,12,46.1,55.4,151,9.0,1398,128,0,0,219,13.1,1284,174,22,39,283,not_reproduced_in_THP1
+Same direction in 5 of 6 THP-1,1347,1347,753,256,292,46,55.9,74.9,156,11.6,1078,113,0,0,211,15.7,984,152,24,21,453,conserved

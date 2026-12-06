@@ -1,0 +1,5 @@
+"gene","beta_prim","FDR_prim","I2","beta_thp","FDR_thp","cls"
+"CXCL8",4.66,5.9e-13,85,6.12,1.3e-60,"conserved"
+"IL1B",5.86,1e-19,92,5.78,1.7e-51,"conserved"
+"IL6",6.28,2.5e-21,96,5.87,1.4e-35,"conserved"
+"TNF",2.94,2.3e-12,95,4.19,4e-26,"not_reproduced_in_THP1"

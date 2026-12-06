@@ -1,0 +1,12 @@
+"variant","core_testable","conserved","weaker","not_reproduced","opposite","eq_t","exceeds_t","inconclusive_t","eq_BH_t","exceeds_BH_t","eq_normal","exceeds_normal","inconclusive_normal","eq_BH_normal","exceeds_BH_normal"
+"Main: 5 primary, 6 THP-1",1347,643,132,562,10,156,113,1078,0,0,211,152,984,24,21
+"Without E-MTAB-5917",1317,696,116,465,40,134,137,1046,0,0,192,175,950,22,57
+"GSE159112 + GSE234829 only",1061,445,235,335,46,88,66,907,0,0,149,117,795,71,40
+"Three added THP-1 only",1311,788,99,364,60,72,124,1115,0,4,150,199,962,24,95
+"Without GSE201354",1324,625,170,517,12,124,96,1104,0,0,188,134,1002,21,14
+"Without the three two-sample datasets",1546,595,273,647,31,86,76,1384,0,0,149,131,1266,14,26
+"Only the four time-matched THP-1 datasets",1271,669,153,400,49,92,123,1056,0,0,161,166,944,22,57
+"Pseudo-count 1",1262,599,140,515,8,150,92,1020,0,0,210,128,924,26,13
+"Fixed-effect THP-1",1347,560,215,562,10,296,185,866,35,4,391,236,720,245,141
+"4 primary (without GSE154345)",1598,684,169,721,24,133,134,1331,0,0,195,182,1221,13,46
+"Core from four primary datasets (without GSE57614)",1677,773,156,736,12,151,128,1398,0,0,219,174,1284,22,39
