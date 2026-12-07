@@ -34,6 +34,14 @@ res <- do.call(rbind, lapply(names(sets), function(s) {
              ci90_low = ci[1], ci90_high = ci[2], p_equivalence = max(p_low, p_up),
              equivalent_pm1 = ci[1] > -1 & ci[2] < 1)
 }))
+# per-dataset set means (used for the heat map in Figure 6)
+sc <- do.call(rbind, lapply(res$gs_name, function(s) {
+  X <- L[L$gene %in% intersect(sets[[s]], common), ]
+  data.frame(gs_name = s, dataset = sub("^lfc_", "", c(pc, tc)),
+             system = rep(c("primary", "THP1"), c(length(pc), length(tc))),
+             mean_lfc = colMeans(X[, c(pc, tc), drop = FALSE]))
+}))
+write.csv(sc, "results_tables/28_pathway_set_scores.csv", row.names = FALSE)
 res$FDR_equivalence <- p.adjust(res$p_equivalence, "BH")
 res$equivalent_after_BH <- res$FDR_equivalence < 0.05
 write.csv(res, "results_tables/28_pathway_common_genes.csv", row.names = FALSE)
